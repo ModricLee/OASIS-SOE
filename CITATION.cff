@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the research article for the method and identify this implementation by version."
+title: "OASIS-SOE | Iterated CKF-EKF for battery state of energy"
+type: software
+version: "0.3.0"
+authors:
+  - name: "OASIS-SOE contributors"
+preferred-citation:
+  type: article
+  title: "State-of-Energy Estimation of a Lithium Iron Phosphate Battery Using an Iterated CKF–EKF Algorithm"
+  authors:
+    - family-names: Xiao
+      given-names: Mingming
+    - family-names: Li
+      given-names: Mofan
+    - family-names: Kang
+      given-names: Jianqiang
+    - family-names: Tian
+      given-names: Zhong
+  journal: Batteries
+  year: 2026
+  volume: 12
+  issue: 10
+  start: 397
+  doi: 10.3390/batteries12100397

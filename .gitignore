@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env*
+dist/
+build/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+# Measurements, checkpoints and local work do not belong in commits.
+*.csv
+*.mat
+*.xlsx
+*.npz
+*.npy
+*.json
+!examples/synthetic.json
+*.log
+*.pdf
+*.zip
+data/
+private/
+results/
+runs/
+local/
