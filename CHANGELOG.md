@@ -1,5 +1,9 @@
 # Changes
 
+## 0.10.0 · optional adaptive recovery
+
+Added a streaming recovery estimator, a deterministic example and tests. The original Tracker, CLI, model format and checkpoint behavior are unchanged. Intermediate experimental revisions were local.
+
 ## 0.3.0 · research preview
 
 This release checks input ranges before each update, records polarity and profile type in the CSV, warns on initialization and clipping, and rejects inconsistent checkpoints. The equations and the three demo settings are unchanged.

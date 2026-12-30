@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the research article for the method and identify this implementation by version."
 title: "OASIS-SOE | Iterated CKF-EKF for battery state of energy"
 type: software
-version: "0.3.0"
+version: "0.10.0"
 authors:
   - name: "OASIS-SOE contributors"
 preferred-citation:
